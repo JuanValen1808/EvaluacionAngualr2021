@@ -1,0 +1,9 @@
+.main-footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  margin-top: auto; /* Empuja el footer al final */
+}
+
+.footer-content p { margin-bottom: 10px; }

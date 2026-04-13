@@ -1,0 +1,44 @@
+<div class="container" *ngIf="especie">
+  <div class="detail-card">
+    <img [src]="especie.imagen" [alt]="especie.nombre" class="main-img">
+    
+    <div class="header">
+      <h1>{{ especie.nombre }}</h1>
+      <p class="scientific"><i>{{ especie.cientifico }}</i></p>
+    </div>
+
+    <div class="info-grid">
+      <div class="info-item" *ngIf="especie.habitat">
+        <strong>📍 Hábitat:</strong> {{ especie.habitat }}
+      </div>
+      
+      <div class="info-item" *ngIf="especie.dieta">
+        <strong>🍎 Dieta:</strong> {{ especie.dieta }}
+      </div>
+      
+      <div class="info-item" *ngIf="especie.vida">
+        <strong>⏳ Longevidad:</strong> {{ especie.vida }}
+      </div>
+
+      <div class="info-item" *ngIf="especie.clima">
+        <strong>☁️ Clima:</strong> {{ especie.clima }}
+      </div>
+      
+      <div class="info-item" *ngIf="especie.tipo || especie.bioma">
+        <strong>🌿 Tipo/Bioma:</strong> {{ especie.tipo || especie.bioma }}
+      </div>
+    </div>
+
+    <div class="special-section">
+      <h3>✨ Habilidad / Info Especial</h3>
+      <p>{{ especie.habilidad || especie.defensa || especie.easterEgg || especie.uso }}</p>
+    </div>
+
+    <div class="stats" *ngIf="especie.peligro || especie.resistencia">
+      <strong>Nivel de Rareza/Resistencia:</strong> 
+      <span>{{ especie.peligro || especie.resistencia }}/10</span>
+    </div>
+
+    <button routerLink="/catalogo" class="btn-back">⬅ Volver al Catálogo</button>
+  </div>
+</div>

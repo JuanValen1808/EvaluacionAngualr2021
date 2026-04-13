@@ -1,0 +1,71 @@
+<div class="home-container">
+  <section class="presentacion">
+    <div class="text-content">
+      <h1>Explora la Naturaleza de Chile</h1>
+      <p class="lead">Descubre la biodiversidad única que habita en nuestro territorio, desde el desierto más árido hasta los hielos eternos.</p>
+      
+      <div class="nosotros-box">
+        <h3>Sobre Nosotros</h3>
+        <p>En <strong>Chile Natural</strong> nos dedicamos a la preservación y educación sobre nuestra flora y fauna.</p>
+        <p class="cita">"Nuestra misión es proteger a las especies en peligro de extinción."</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="conoce-nuestra">
+    <h2>Conoce nuestra...</h2>
+    
+    <div class="circulos-container">
+      <div class="circulo-item" [routerLink]="['/catalogo']" [queryParams]="{filtro: 'fauna'}">
+        <div class="circulo fauna">
+          <img src="assets/img/fauna/monito.png" alt="Fauna">
+          <div class="circulo-overlay">
+            <span>Fauna</span>
+          </div>
+        </div>
+        <p>Fauna</p>
+      </div>
+
+      <div class="circulo-item" [routerLink]="['/catalogo']" [queryParams]="{filtro: 'flora'}">
+        <div class="circulo flora">
+          <img src="assets/img/flora/araucaria.png" alt="Flora">
+          <div class="circulo-overlay">
+            <span>Flora</span>
+          </div>
+        </div>
+        <p>Flora</p>
+      </div>
+
+      <div class="circulo-item" [routerLink]="['/catalogo']" [queryParams]="{filtro: 'ecosistema'}">
+        <div class="circulo ecosistema">
+          <img src="assets/img/ecosistemas/bosque.png" alt="Ecosistemas">
+          <div class="circulo-overlay">
+            <span>Ecosistemas</span>
+          </div>
+        </div>
+        <p>Ecosistemas</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="carrusel-section" *ngIf="afiches.length > 0">
+    <h2>Compromiso Ambiental</h2>
+    
+    <div class="carousel-wrapper">
+      <button class="nav-btn" (click)="anterior()">❮</button>
+
+      <div class="afiche-card">
+        <div class="afiche-img">
+          <img [src]="afiches[indiceActual].imagen" [alt]="afiches[indiceActual].titulo">
+        </div>
+        <div class="afiche-info">
+          <h3>{{ afiches[indiceActual].titulo }}</h3>
+          <p>{{ afiches[indiceActual].descripcion }}</p>
+          <button routerLink="/contacto" class="btn-contacto">Contáctanos</button>
+        </div>
+      </div>
+
+      <button class="nav-btn" (click)="siguiente()">❯</button>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,26 @@
+<div class="catalog-container">
+  <h2>Catálogo de Biodiversidad</h2>
+
+  <div class="filter-bar">
+    <button (click)="filtrar('todos')" [class.active]="categoriaActual === 'todos'">Todos</button>
+    <button (click)="filtrar('fauna')" [class.active]="categoriaActual === 'fauna'">🐾 Fauna</button>
+    <button (click)="filtrar('flora')" [class.active]="categoriaActual === 'flora'">🌿 Flora</button>
+    <button (click)="filtrar('ecosistema')" [class.active]="categoriaActual === 'ecosistema'">🌎 Ecosistemas</button>
+  </div>
+  
+  <div class="grid-catalogo">
+    <div class="card-especie" *ngFor="let item of especiesFiltradas">
+      <img [src]="item.imagen" [alt]="item.nombre">
+      
+      <div class="overlay">
+        <div class="nombre-especie">{{ item.nombre }}</div>
+        
+        <button 
+          class="btn-detalles" 
+          [routerLink]="['/especie', item.id]">
+          Ver Ficha Técnica
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

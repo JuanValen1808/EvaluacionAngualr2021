@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "titulo": "Protege el Agua",
+    "descripcion": "Cada gota cuenta. Aprende técnicas para reducir el consumo en tu hogar.",
+    "imagen": "assets/img/afiches/agua.png"
+  },
+  {
+    "id": 2,
+    "titulo": "Residuos Cero",
+    "descripcion": "Reduce, reutiliza y recicla. El cambio empieza con pequeñas acciones diarias.",
+    "imagen": "assets/img/afiches/reciclaje.png"
+  }
+]

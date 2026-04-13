@@ -1,0 +1,67 @@
+[
+  {
+    "id": 501,
+    "nombre": "Polera Flora Nativa",
+    "precio": 15990,
+    "descripcion": "100% algodón orgánico con diseño de Araucarias.",
+    "imagen": "assets/img/shop/polera.jpeg",
+    "categoria": "ropa"
+  },
+  {
+    "id": 502,
+    "nombre": "Guía de Campo: Aves",
+    "precio": 12500,
+    "descripcion": "Ilustraciones detalladas de aves de la zona central.",
+    "imagen": "assets/img/shop/guia.jpeg",
+    "categoria": "libros"
+  },
+  {
+    "id": 503,
+    "nombre": "Juego de Postales: Fauna Chilena",
+    "precio": 8500,
+    "descripcion": "Set de 10 postales ilustradas con especies protegidas.",
+    "imagen": "assets/img/shop/postales.jpeg",
+    "categoria": "papeleria"
+  },
+  {
+    "id": 504,
+    "nombre": "Botella Acero: Bosque Nativo",
+    "precio": 14990,
+    "descripcion": "Botella térmica de 750ml, libre de BPA.",
+    "imagen": "assets/img/shop/botella.jpeg",
+    "categoria": "accesorios"
+  },
+  {
+    "id": 505,
+    "nombre": "Gorro Lana de Oveja",
+    "precio": 12000,
+    "descripcion": "Tejido a mano por artesanas del sur de Chile.",
+    "imagen": "assets/img/shop/gorro.jpeg",
+    "categoria": "ropa"
+  },
+  {
+    "id": 506,
+    "nombre": "Libreta de Campo: Observación",
+    "precio": 9990,
+    "descripcion": "Papel reciclado, ideal para dibujos y notas de campo.",
+    "imagen": "assets/img/shop/libreta.jpeg",
+    "categoria": "papeleria"
+  },
+  {
+    "id": 507,
+    "nombre": "Totebag: Zorro Culpeo",
+    "precio": 7500,
+    "descripcion": "Bolsa de tela resistente para reducir el uso de plástico.",
+    "imagen": "assets/img/shop/totebag.jpeg",
+    "categoria": "accesorios"
+  },
+  {
+    "id": 508,
+    "nombre": "Poster: Mapa Ecosistemas",
+    "precio": 18000,
+    "descripcion": "Mapa detallado de los biomas de Chile (50x70cm).",
+    "imagen": "assets/img/shop/mapa.jpeg",
+    "categoria": "papeleria"
+  }
+
+]

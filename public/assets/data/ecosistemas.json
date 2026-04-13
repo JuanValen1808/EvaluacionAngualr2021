@@ -1,0 +1,98 @@
+[
+  {
+    "id": 201,
+    "categoria": "ecosistema",
+    "nombre": "Desierto de Atacama",
+    "bioma": "Desierto absoluto",
+    "temperatura": "0°C a 40°C",
+    "biodiversidad": "Extremófila",
+    "jefe": "Zorro Culpeo",
+    "darkSouls": "10/10",
+    "easterEgg": "Mano del Desierto: Un spawn point gigante.",
+    "imagen": "assets/img/ecosistemas/atacama.png"
+  },
+  {
+    "id": 202,
+    "categoria": "ecosistema",
+    "nombre": "Altiplano Andino",
+    "bioma": "Puna de alta montaña",
+    "temperatura": "-15°C a 15°C",
+    "biodiversidad": "Alta en aves y camélidos",
+    "jefe": "Puma Andino",
+    "darkSouls": "8/10",
+    "easterEgg": "Salares que funcionan como espejos perfectos.",
+    "imagen": "assets/img/ecosistemas/altiplano.png"
+  },
+  {
+    "id": 203,
+    "categoria": "ecosistema",
+    "nombre": "Matorral Esclerófilo",
+    "bioma": "Bosque mediterráneo",
+    "temperatura": "5°C a 32°C",
+    "biodiversidad": "Endemismo masivo",
+    "jefe": "Degú",
+    "darkSouls": "4/10",
+    "easterEgg": "El Desierto Florido: un evento aleatorio de skin.",
+    "imagen": "assets/img/ecosistemas/matorral.jpg"
+  },
+  {
+    "id": 204,
+    "categoria": "ecosistema",
+    "nombre": "Bosque Valdiviano",
+    "bioma": "Bosque templado lluvioso",
+    "temperatura": "7°C a 20°C",
+    "biodiversidad": "Selva fría milenaria",
+    "jefe": "Monito del Monte",
+    "darkSouls": "6/10",
+    "easterEgg": "Especies que parecen concept art de fantasía.",
+    "imagen": "assets/img/ecosistemas/bosque.png"
+  },
+  {
+    "id": 205,
+    "categoria": "ecosistema",
+    "nombre": "Archipiélago Juan Fernández",
+    "bioma": "Bosque oceánico insular",
+    "temperatura": "12°C a 22°C",
+    "biodiversidad": "Nivel Galápagos",
+    "jefe": "Lobo Fino",
+    "darkSouls": "7/10",
+    "easterEgg": "La isla que inspiró a Robinson Crusoe.",
+    "imagen": "assets/img/ecosistemas/jf.png"
+  },
+  {
+    "id": 206,
+    "categoria": "ecosistema",
+    "nombre": "Estepa Patagónica",
+    "bioma": "Semidesierto frío",
+    "temperatura": "-5°C a 18°C",
+    "biodiversidad": "Especies corredoras",
+    "jefe": "Ñandú",
+    "darkSouls": "7/10",
+    "easterEgg": "Nubes lenticulares que parecen OVNIs.",
+    "imagen": "assets/img/ecosistemas/estepa.png"
+  },
+  {
+    "id": 207,
+    "categoria": "ecosistema",
+    "nombre": "Canales y Fiordos",
+    "bioma": "Ecosistema marino-terrestre",
+    "temperatura": "4°C a 12°C",
+    "biodiversidad": "Gigantes marinos",
+    "jefe": "Ballena Azul",
+    "darkSouls": "9/10",
+    "easterEgg": "Glaciares que 'rujen' al desprenderse.",
+    "imagen": "assets/img/ecosistemas/cyf.png"
+  },
+  {
+    "id": 208,
+    "categoria": "ecosistema",
+    "nombre": "Antártica Chilena",
+    "bioma": "Tundra polar",
+    "temperatura": "-30°C a 2°C",
+    "biodiversidad": "Especializada en frío",
+    "jefe": "Foca Leopardo",
+    "darkSouls": "11/10",
+    "easterEgg": "Auroras polares nivel legendario.",
+    "imagen": "assets/img/ecosistemas/antartica.png"
+  }
+]

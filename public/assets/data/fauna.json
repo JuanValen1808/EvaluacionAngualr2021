@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "categoria": "fauna",
+    "nombre": "Monito del Monte",
+    "cientifico": "Dromiciops gliroides",
+    "habitat": "Bosques templados húmedos",
+    "dieta": "Omnívoro",
+    "vida": "2-5 años",
+    "habilidad": "Fósil viviente: Es el único representante vivo de un orden que existió hace 40 millones de años.",
+    "peligro": 1,
+    "imagen": "assets/img/fauna/monito.png"
+  },
+  {
+    "id": 2,
+    "categoria": "fauna",
+    "nombre": "Zorro de Darwin",
+    "cientifico": "Lycalopex fulvipes",
+    "habitat": "Bosques costeros y cordillera de Nahuelbuta",
+    "dieta": "Omnívoro",
+    "vida": "7 años",
+    "habilidad": "Modo Ninja: Es uno de los cánidos más pequeños y raros del mundo.",
+    "peligro": 2,
+    "imagen": "assets/img/fauna/zoro.png"
+  },
+  {
+    "id": 3,
+    "categoria": "fauna",
+    "nombre": "Huemul",
+    "cientifico": "Hippocamelus bisulcus",
+    "habitat": "Cordillera de los Andes del sur",
+    "dieta": "Herbívoro",
+    "vida": "10-14 años",
+    "habilidad": "Escalador Pro: Sus pezuñas están diseñadas para subir pendientes verticales.",
+    "peligro": 1,
+    "imagen": "assets/img/fauna/huemul.jpeg"
+  },
+  {
+    "id": 4,
+    "categoria": "fauna",
+    "nombre": "Pudu",
+    "cientifico": "Pudu puda",
+    "habitat": "Bosque nativo denso",
+    "dieta": "Herbívoro",
+    "vida": "8-10 años",
+    "habilidad": "Maestro del Escondite: Es el ciervo más pequeño del mundo.",
+    "peligro": 1,
+    "imagen": "assets/img/fauna/pudu.png"
+  },
+  {
+    "id": 5,
+    "categoria": "fauna",
+    "nombre": "Gato Guiña",
+    "cientifico": "Leopardus guigna",
+    "habitat": "Bosques esclerófilos y templados",
+    "dieta": "Carnívoro",
+    "vida": "11 años",
+    "habilidad": "Parkour Extremo: Vive gran parte de su vida saltando entre las copas de los árboles.",
+    "peligro": 3,
+    "imagen": "assets/img/fauna/gato.png"
+  },
+  {
+    "id": 6,
+    "categoria": "fauna",
+    "nombre": "Rana de Darwin",
+    "cientifico": "Rhinoderma darwinii",
+    "habitat": "Zonas con mucha humedad y musgo",
+    "dieta": "Insectívoro",
+    "vida": "10-15 años",
+    "habilidad": "Padre del Año: El macho guarda los huevos en su boca hasta que están listos.",
+    "peligro": 1,
+    "imagen": "assets/img/fauna/ranita.png"
+  },
+  {
+    "id": 7,
+    "categoria": "fauna",
+    "nombre": "Chinchilla de Cordillera",
+    "cientifico": "Chinchilla chinchilla",
+    "habitat": "Zonas rocosas de alta montaña",
+    "dieta": "Herbívoro",
+    "vida": "10-15 años",
+    "habilidad": "Armadura de Seda: Su pelaje es tan denso que los parásitos se asfixian en él.",
+    "peligro": 1,
+    "imagen": "assets/img/fauna/chinchilla.jpeg"
+  },
+  {
+    "id": 8,
+    "categoria": "fauna",
+    "nombre": "Lagarto Gruñidor de Álvaro",
+    "cientifico": "Pristidactylus alvaroi",
+    "habitat": "Cerros de la zona central",
+    "dieta": "Insectívoro",
+    "vida": "Desconocida",
+    "habilidad": "Grito de Guerra: Emite un chillido audible cuando se siente amenazado.",
+    "peligro": 2,
+    "imagen": "assets/img/fauna/grunidor.jpeg"
+  },
+  {
+    "id": 9,
+    "categoria": "fauna",
+    "nombre": "Canastero del Sur",
+    "cientifico": "Asthenes anthoides",
+    "habitat": "Matorrales y estepas",
+    "dieta": "Insectívoro",
+    "vida": "3-5 años",
+    "habilidad": "Arquitecto Rebelde: Construye nidos de ramas que parecen fortalezas.",
+    "peligro": 1,
+    "imagen": "assets/img/fauna/canastero.jpeg"
+  },
+  {
+    "id": 10,
+    "categoria": "fauna",
+    "nombre": "Vicuña",
+    "cientifico": "Vicugna vicugna",
+    "habitat": "Altiplano a más de 4000 metros",
+    "dieta": "Herbívoro",
+    "vida": "15-20 años",
+    "habilidad": "Súper Pulmones: Corre a 50 km/h en lugares con casi nada de oxígeno.",
+    "peligro": 2,
+    "imagen": "assets/img/fauna/vicuna.jpeg"
+  }
+]
